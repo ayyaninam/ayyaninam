@@ -225,7 +225,7 @@ CI/CD pipelines, containerization, and deployment strategies that never fail
     <a href="https://www.upwork.com/freelancers/ayyan">
       <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/>
     </a>
-    <a href="mailto:contact@ayyaninam.com">
+    <a href="mailto:ayaaninam555@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </p>
