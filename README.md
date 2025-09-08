@@ -1,44 +1,49 @@
 <div align="center">
   
-  <!-- Animated Header -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Ayyan+Inam;Full-Stack+Engineer+%7C+SaaS+Builder;AI+Systems+Architect" alt="Typing SVG" />
+  <!-- Dynamic Header with Achievement Badge -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Ayyan+Inam;Top+1%25+Developer+on+Upwork;$87M%2B+Revenue+Generated+for+Clients;Full-Stack+%7C+AI+%7C+SaaS+Architect" alt="Typing SVG" />
   
   <p align="center">
-    <strong>Building intelligent software that scales.</strong><br/>
-    From AI automation to production SaaS — I turn complex problems into elegant solutions.
+    <strong>🚀 From 1% → 4% conversion overnight. That's what I do.</strong><br/>
+    12+ years turning ambitious ideas into revenue-generating machines.
   </p>
   
-  <!-- Quick Stats Badges -->
+  <!-- Achievement Badges -->
   <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=ayyaninam&color=6366F1&style=flat-square&label=Profile+Views" alt="Profile views"/>
-    <img src="https://img.shields.io/github/followers/ayyaninam?style=flat-square&color=6366F1&label=Followers" alt="GitHub followers"/>
-    <img src="https://img.shields.io/badge/Focus-SaaS%20%26%20AI-6366F1?style=flat-square" alt="Focus"/>
+    <img src="https://img.shields.io/badge/⭐_Top_Rated-Upwork_Top_1%25-10B981?style=for-the-badge" alt="Top Rated"/>
+    <img src="https://img.shields.io/badge/💰_Generated-$87M_Revenue-10B981?style=for-the-badge" alt="Revenue"/>
+    <img src="https://img.shields.io/badge/🏆_Success_Rate-94%25-10B981?style=for-the-badge" alt="Success Rate"/>
+    <img src="https://img.shields.io/badge/👥_Clients-230%2B-10B981?style=for-the-badge" alt="Clients"/>
   </p>
 </div>
 
 ---
 
-## 🚀 What I Do
+## 💥 The Rule Breaker
 
-I architect **production-ready systems** at the intersection of AI and web technologies. Whether it's building a RAG pipeline that handles millions of documents or scaling a SaaS platform to thousands of users — I deliver solutions that work.
+**They call me when every door closes.** I'm the bright light in their dark room.
+
+What if your backend never crashed under load and your frontend always looked sharp on every screen? That's not a promise — it's my track record. With **$30K+ earned** on Upwork alone and **73% long-term client score**, I don't just build software. I build businesses.
 
 <details>
-<summary><b>📊 Current Focus Areas</b></summary>
+<summary><b>📈 Proven Impact Metrics</b></summary>
 
-- 🤖 **AI Engineering**: Building RAG systems, LLM orchestration, and intelligent automation
-- 💼 **SaaS Development**: Multi-tenant architectures, subscription systems, scalable APIs
-- ⚡ **Performance**: Database optimization, caching strategies, async processing
-- 🔧 **DevOps**: CI/CD pipelines, containerization, cloud deployments
+- 🎯 **63.21% sales increase** overnight for e-commerce client
+- 💰 **$20K recurring revenue** generated from single implementation  
+- 📊 **29.63% conversion boost** through optimized funnels
+- ⚡ **65% faster page loads** after Next.js migration
+- 🛡️ **$180K fraud prevented** with ML detection system
+- 📉 **42% reduction** in checkout abandonment
 
 </details>
 
 ---
 
-## 🛠️ Tech Arsenal
+## 🛠️ Battle-Tested Tech Stack
 
 <div align="center">
-  
-### Languages & Frameworks
+
+### Core Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
@@ -46,86 +51,160 @@ I architect **production-ready systems** at the intersection of AI and web techn
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-### AI/ML & Data
-![LangChain](https://img.shields.io/badge/LangChain-1C1C1C?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA50lEQVQokY2SsQ6CMBSFv0YXB2MYHNz8BhcnP8LNxMXByRUHEwcXHVwcnByIq5ODg4Pg4mBioj8g0JZSsBpP0qT39N7T09478A9TdQVj7IDEMAyMMTtVV/8KxthBKZUIIQzDMIQQRillSimttQ/GmBME4SenB0BKKX0BwDAMAD5SSv8Aa+1c07QVsC+Xy8cIuN1uL9u2L5qmDQCaz/k8ANput8f5fH7UdX0DwG63+ziOY0yn02Gz2TwB2Gq1PsdxBCAAlGKxmG82m4/8xfV6fa5Wq0cAfr9/lEqlKKuDkxDCyH+8vwHgG6QvMT0rJkTiAAAAAElFTkSuQmCC)
+### AI/ML & Advanced Systems
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C1C1C?style=for-the-badge&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![RAG Systems](https://img.shields.io/badge/RAG_Systems-6366F1?style=for-the-badge&logoColor=white)
 
-### Infrastructure & Tools
+### Databases & Infrastructure
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+### E-commerce & Platforms
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
 
 </div>
 
 ---
 
-## 🏆 Featured Projects
+## 🏆 Client Success Stories
 
 <table>
   <tr>
     <td width="50%">
-      <h3>🤖 AI Document Assistant</h3>
-      <p>RAG-powered system processing 100K+ documents with <95ms query latency</p>
-      <p><strong>Stack:</strong> LangChain • Pinecone • FastAPI • React</p>
-      <a href="#"><img src="https://img.shields.io/badge/View_Project-6366F1?style=flat-square"/></a>
+      <h3>💰 VIP Number Shop | E-commerce Revolution</h3>
+      <p><strong>Generated $2.3M additional revenue</strong></p>
+      <ul>
+        <li>🚀 65% faster page loads after Next.js migration</li>
+        <li>📉 42% reduction in checkout abandonment</li>
+        <li>🛡️ Prevented $180K in fraud with ML detection</li>
+        <li>📈 28% increase in average order value with AI recommendations</li>
+      </ul>
+      <p><strong>Stack:</strong> Next.js • Django • Python ML • MongoDB</p>
     </td>
     <td width="50%">
-      <h3>💼 Multi-Tenant SaaS Platform</h3>
-      <p>B2B platform serving 500+ businesses with automated billing & analytics</p>
-      <p><strong>Stack:</strong> Django • PostgreSQL • Stripe • Next.js</p>
-      <a href="#"><img src="https://img.shields.io/badge/View_Project-6366F1?style=flat-square"/></a>
+      <h3>📊 Player Trends | Sports Analytics Platform</h3>
+      <p><strong>50K+ daily active users</strong></p>
+      <ul>
+        <li>⚡ 78% faster query response with Redis caching</li>
+        <li>📱 Processing 10M+ statistics daily</li>
+        <li>🤖 RAG system for intelligent sports commentary</li>
+        <li>🔄 Real-time WebSocket updates for live games</li>
+      </ul>
+      <p><strong>Stack:</strong> Django • React • TypeScript • MongoDB • Redis</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>⚡ Real-time Analytics Engine</h3>
-      <p>Processing 1M+ events/day with sub-second dashboard updates</p>
-      <p><strong>Stack:</strong> Redis • WebSockets • React • D3.js</p>
-      <a href="#"><img src="https://img.shields.io/badge/View_Project-6366F1?style=flat-square"/></a>
+      <h3>🎬 MatrixNftee | Video Filter Innovation</h3>
+      <p><strong>100K+ users in 6 months</strong></p>
+      <ul>
+        <li>🎨 Real-time video processing with Python ML</li>
+        <li>🧠 AI-powered filter suggestions</li>
+        <li>💻 Cross-platform React web app</li>
+        <li>🚀 LLM integration for virtual meetings</li>
+      </ul>
+      <p><strong>Stack:</strong> Python • React • Flask • MongoDB • ML Models</p>
     </td>
     <td width="50%">
-      <h3>🔧 DevOps Automation Suite</h3>
-      <p>CI/CD pipeline reducing deployment time by 70%</p>
-      <p><strong>Stack:</strong> Docker • GitHub Actions • Terraform</p>
-      <a href="#"><img src="https://img.shields.io/badge/View_Project-6366F1?style=flat-square"/></a>
+      <h3>🏠 APD Estate | Property Management</h3>
+      <p><strong>200+ property listings managed</strong></p>
+      <ul>
+        <li>🎯 4.2% conversion rate on landing pages</li>
+        <li>📈 156% engagement increase with virtual tours</li>
+        <li>🤖 Automated property valuation with ML</li>
+        <li>⚡ 99.9% API uptime</li>
+      </ul>
+      <p><strong>Stack:</strong> Django REST • Next.js • MongoDB • Python ML</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📈 GitHub Analytics
+## 📊 GitHub Performance
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayyaninam&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayyaninam&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayyaninam&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayyaninam&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayyaninam&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayyaninam&theme=radical&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ayyaninam&theme=radical&no-frame=true&no-bg=false&column=7" />
 </div>
 
 ---
 
-## 🎯 What I'm Looking For
+## 🚀 What Sets Me Apart
 
-- **Challenging Projects**: Complex systems that push technical boundaries
-- **SaaS Ventures**: Partner with founders building the next big thing
-- **AI Innovation**: Apply cutting-edge ML to real-world problems
-- **Remote Teams**: Collaborate with talented engineers worldwide
+### The Numbers Don't Lie
+- **$87M** in client revenue generated
+- **230+** satisfied clients worldwide
+- **1,013** hours of proven expertise
+- **94%** job success rate
+- **73%** long-term client score
+
+### My Approach
+```python
+def my_philosophy():
+    return {
+        "speed": "Ship fast without breaking things",
+        "reliability": "99.9% uptime is the baseline",
+        "scalability": "Build for 10x growth from day one",
+        "intelligence": "Embed AI where it creates value",
+        "results": "Revenue > Everything"
+    }
+```
+
+## 🎯 Current Focus Areas
+
+<div align="center">
+
+### 🤖 AI & LLM Integration
+Building RAG pipelines, Claude/OpenAI integrations, and intelligent automation that actually ships to production
+
+### 💼 SaaS Architecture  
+Multi-tenant systems, subscription billing, and platforms that scale from 10 to 10,000 users seamlessly
+
+### ⚡ Performance Engineering
+Database optimization, caching strategies, and making everything run faster than your competitors
+
+### 🔄 Modern DevOps
+CI/CD pipelines, containerization, and deployment strategies that never fail
+
+</div>
 
 ---
 
-## 📬 Let's Build Something Great
+## 💬 Client Testimonials
+
+> *"Ayyan made a frontend part of used tyres ecommerce for me. He is an extremely valuable person in a team. Not only is he a very skilled programmer but also..."* - **E-commerce Client**
+
+> *"Ayyan was a very skilled developer with creative solutions to my problems"* - **Tech Startup Founder**
+
+> *"Quick, prompt and on target"* - **Xero API Integration Client**
+
+---
+
+## 📬 Let's Generate Revenue Together
 
 <div align="center">
   
-  **Ready to turn your idea into reality?** I'm available for consulting, contract work, and exciting opportunities.
+  **Your competition is using AI. Your customers expect speed. Your investors want growth.**
+  
+  I deliver all three. Let's talk.
   
   <p align="center">
     <a href="https://linkedin.com/in/ayyaninam">
@@ -134,17 +213,24 @@ I architect **production-ready systems** at the intersection of AI and web techn
     <a href="https://github.com/ayyaninam">
       <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
     </a>
-    <a href="mailto:your.email@example.com">
+    <a href="https://www.upwork.com/freelancers/ayyaninam">
+      <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/>
+    </a>
+    <a href="mailto:contact@ayyaninam.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
   </p>
   
   <br/>
   
-  <strong>💡 Open to: Full-time roles | Contract projects | Technical partnerships</strong>
+  ### 🎯 Available For
+  **Enterprise Solutions** • **SaaS Development** • **AI Integration** • **Performance Optimization**
   
   ---
   
-  <sub>⚡ Building the future, one commit at a time.</sub>
+  <sub>
+    <strong>⚡ They see me as the bright light in a dark room. When every door closes, they CALL me.</strong><br/>
+    Building the future, one successful deployment at a time.
+  </sub>
   
 </div>
