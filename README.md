@@ -73,7 +73,6 @@ What if your backend never crashed under load and your frontend always looked sh
 
 </div>
 
----
 
 ## 🏆 Client Success Stories
 
@@ -133,16 +132,24 @@ What if your backend never crashed under load and your frontend always looked sh
 ## 📊 GitHub Performance
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ayyaninam&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayyaninam&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
+  
+  <a href="https://github.com/ayyaninam">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ayyaninam&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ayyaninam&layout=compact&langs_count=8&theme=radical"/>
+  </a>
+  
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayyaninam&theme=radical&hide_border=true" />
+  
+  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ayyaninam&theme=radical&hide_border=true)
+  
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ayyaninam&theme=radical&no-frame=true&no-bg=false&column=7" />
+  
+  ![Trophy](https://github-profile-trophy.vercel.app/?username=ayyaninam&theme=radical&no-frame=true&no-bg=false&column=7)
+  
 </div>
 
 ---
@@ -167,6 +174,8 @@ def my_philosophy():
         "results": "Revenue > Everything"
     }
 ```
+
+---
 
 ## 🎯 Current Focus Areas
 
@@ -213,7 +222,7 @@ CI/CD pipelines, containerization, and deployment strategies that never fail
     <a href="https://github.com/ayyaninam">
       <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
     </a>
-    <a href="https://www.upwork.com/freelancers/ayyaninam">
+    <a href="https://www.upwork.com/freelancers/ayyan">
       <img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/>
     </a>
     <a href="mailto:contact@ayyaninam.com">
